@@ -1,0 +1,1 @@
+2015.11.09 - hugoofab - Added label as an optional parameter of the Table::addField()
